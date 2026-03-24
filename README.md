@@ -1,1 +1,3 @@
-# jsd79-IT-340-Lab-7-repo
+
+# IT340 Lab 7
+Frontend Angular Project
